@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+data/E0.csv
+data/SP1.csv
+data/D1.csv
+data/I1.csv
+data/F1.csv
+
+player-data-columns.md
+team-data-columns.md
