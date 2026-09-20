@@ -1,10 +1,10 @@
 # Football Data Analysis
 
-Exploratory data analysis of the 2025-26 football season across Europe's top five leagues using Python and Pandas.
+Analysis of the 2025-26 football season across Europe's top five leagues using Python and Pandas.
 
 ## Data
 
-The project uses player statistics and match data from:
+The project uses player statistics and match data covering:
 
 - Premier League
 - La Liga
@@ -12,24 +12,47 @@ The project uses player statistics and match data from:
 - Serie A
 - Ligue 1
 
-Match data: Football-Data.co.uk
+### Player Data
+
+Player-level statistics including:
+
+- Goals and assists
+- Shooting statistics
+- Playing time
+- Defensive statistics
+- Goalkeeping statistics
+
+Source: Kaggle
+
+### Match Data
+
+Match-level statistics including:
+
+- Full-time and half-time results
+- Goals
+- Shots and shots on target
+- Fouls
+- Corners
+- Yellow and red cards
+
+Source: Football-Data.co.uk
 
 ## Player Analysis
 
 `player-analysis.ipynb`
 
-This section mainly analyzes top goalscorers and different ways of comparing goalscoring performance.
+This section analyzes goalscoring performance from different perspectives.
 
 - Top goalscorers
 - Non-penalty goals
 - Goals per 90
 - Goals per 90 at different minimum playing-time thresholds
 
-## Match Analysis
+## Match-Level Analysis
 
-`match-analysis.ipynb`
+`match-level-analysis.ipynb`
 
-This section mainly analyzes what makes a team win.
+This section analyzes patterns within individual matches and factors associated with winning.
 
 - Home advantage
 - Shots and match results
@@ -38,10 +61,57 @@ This section mainly analyzes what makes a team win.
 - Smash-and-grab wins
 - Physicality across leagues
 
+## Team-Level Analysis
+
+`team-level-analysis.ipynb`
+
+This section transforms match data into a team-level format for further analysis.
+
+Planned analyses include:
+
+- Comeback kings
+- Protecting leads
+- Home and away performance
+- Head-to-head and opponent-based analysis
+
+## League-Level Analysis
+
+`league-level-analysis.ipynb`
+
+This section compares teams and performance across Europe's top five leagues.
+
+- League toppers
+- Goals scored across leagues
+- Goals conceded across leagues
+- Highest-scoring teams
+- Lowest-conceding teams
+- Goal difference comparisons
+
+## League Competitiveness
+
+`league-competitiveness.ipynb`
+
+This section tracks cumulative points throughout the season to analyze how league races developed over time.
+
+League competitiveness will be examined from three perspectives:
+
+- Title race
+- European qualification race
+- Relegation battle
+
 ## Tools
 
 Python, Pandas, Jupyter Notebook
 
+## Upcoming
+
+- Data visualization using Matplotlib, Seaborn, and Plotly
+- Descriptive statistical analysis
+- Deeper analysis of attacking and defensive performance
+- League competitiveness throughout the season
+- Team-level analysis including comebacks and opponent matchups
+- FC Barcelona case study
+
 ## Status
 
-Work in progress. Team analysis and visualizations will be added later.
+Work in progress. The project will continue to expand as new data analysis and visualization concepts are learned.
