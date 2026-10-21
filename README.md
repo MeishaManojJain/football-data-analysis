@@ -93,22 +93,18 @@ This section compares teams and performance across Europe's top five leagues.
 
 This section tracks cumulative points throughout the season to analyze how league races developed over time.
 
-League competitiveness will be examined from three perspectives:
-
-- Title race
-- European qualification race
-- Relegation battle
+The current analysis focuses on the La Liga title race. It plots cumulative points and each contender's points gap to the league leader for Barcelona, Real Madrid, and Atletico Madrid, and compares the teams' point progression across the season with a box plot.
 
 ## Tools
 
-Python, Pandas, Jupyter Notebook
+Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
 
 ## Upcoming
 
-- Data visualization using Matplotlib, Seaborn, and Plotly
+- Interactive data visualization using Plotly
 - Descriptive statistical analysis
 - Deeper analysis of attacking and defensive performance
-- League competitiveness throughout the season
+- European qualification and relegation races across the leagues
 - Team-level analysis including comebacks and opponent matchups
 - FC Barcelona case study
 
