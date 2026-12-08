@@ -1,6 +1,6 @@
 # Football Data Analysis
 
-Analysis of the 2025–26 football season across Europe's top five leagues using Python and Pandas.
+Analysis of the 2025–26 football season across Europe's top five leagues using Python, Pandas and statistical data analysis.
 
 ## Data
 
@@ -39,9 +39,9 @@ Source: Football-Data.co.uk
 
 The original datasets are not included in the repository due to data usage and redistribution restrictions.
 
-## Player Analysis
+## Player-Level Analysis
 
-`player-analysis.ipynb`
+[player-analysis.ipynb](player-analysis.ipynb)
 
 This section analyzes goalscoring performance and playing time across Europe's top five leagues.
 
@@ -57,7 +57,7 @@ This section analyzes goalscoring performance and playing time across Europe's t
 
 ## Match-Level Analysis
 
-`match-level-analysis.ipynb`
+[match-level-analysis.ipynb](match-level-analysis.ipynb)
 
 This section analyzes patterns within individual matches and factors associated with winning.
 
@@ -70,7 +70,7 @@ This section analyzes patterns within individual matches and factors associated 
 
 ## Team-Level Analysis
 
-`team-level-analysis.ipynb`
+[team-level-analysis.ipynb](team-level-analysis.ipynb)
 
 This section transforms match data into a team-level format, representing each match from both teams' perspectives.
 
@@ -83,20 +83,21 @@ This section transforms match data into a team-level format, representing each m
 
 ## League-Level Analysis
 
-`league-level-analysis.ipynb`
+[league-level-analysis.ipynb](league-level-analysis.ipynb)
 
-This section compares teams and performance across Europe's top five leagues.
+This section compares teams and overall performance across Europe's top five leagues.
 
-- League toppers
+- League standings and league toppers
 - Goals scored across leagues
-- Goals conceded across leagues
+- Average goals scored per team per match
 - Highest-scoring teams
 - Lowest-conceding teams
 - Goal difference comparisons
+- Per-match comparisons to account for differences in the number of matches played
 
 ## League Competitiveness
 
-`league-competitiveness.ipynb`
+[league-competitiveness.ipynb](league-competitiveness.ipynb)
 
 This section tracks cumulative points throughout the season to analyze how league races developed over time.
 
@@ -117,14 +118,12 @@ This section tracks cumulative points throughout the season to analyze how leagu
 
 ## Upcoming
 
+- Completion of league competitiveness analysis
 - Linear regression
 - Logistic regression
 - Model evaluation
-- Interactive data visualization using Plotly
-- Deeper analysis of attacking and defensive performance
-- European qualification and relegation races across leagues
-- FC Barcelona case study
+- Regularization
 
 ## Status
 
-Work in progress. The project will continue to expand as new data analysis, visualization and statistical modelling concepts are applied.
+Work in progress. Player-level, match-level, team-level and league-level analyses are complete. The remaining work focuses on league competitiveness and the application of regression and statistical modelling techniques.
