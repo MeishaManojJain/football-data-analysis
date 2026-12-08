@@ -43,12 +43,17 @@ The original datasets are not included in the repository due to data usage and r
 
 `player-analysis.ipynb`
 
-This section analyzes goalscoring performance from different perspectives.
+This section analyzes goalscoring performance and playing time across Europe's top five leagues.
 
-- Top goalscorers
+- Overall and league-wise top goalscorers
 - Non-penalty goals
-- Goals per 90
-- Goals per 90 at different minimum playing-time thresholds
+- Goals per 90 minutes
+- Comparison of goals per 90 at different playing-time thresholds
+- Distribution of minutes played among forwards
+- Descriptive statistics, skewness and quantile analysis
+- Relationship between minutes played and goalscoring performance
+- Selection of a minimum playing-time threshold
+- Comparison of goalscoring distributions across leagues using KDE and joint plots
 
 ## Match-Level Analysis
 
