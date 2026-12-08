@@ -78,6 +78,7 @@ Match data is transformed into a team-level format, representing each match from
 - Most dominant match performances
 - Head-to-head dominance based on wins and aggregate goal difference
 - Closest head-to-head matchups
+- Visualization of team-wise and league-wise comebacks
 
 ### League-Level Analysis
 
@@ -111,7 +112,7 @@ The LCI was developed using three components:
 - European qualification battle
 - Relegation battle
 
-Different formulas, weights and hypothetical scenarios were tested before selecting the final scoring functions. The three scores were then normalized and averaged.
+Different formulas, weights and hypothetical scenarios were tested before selecting the final scoring functions. The three scores were then normalized and averaged to calculate the overall LCI.
 
 ## Key Findings
 
@@ -131,7 +132,7 @@ Different formulas, weights and hypothetical scenarios were tested before select
 | 4 | Serie A | 35.59 |
 | 5 | Bundesliga | 26.05 |
 
-The LCI measures relative competitiveness based on final league standings. It does not measure the overall quality of a league or capture every change in competitiveness throughout the season.
+The LCI measures relative competitiveness based on final league standings. It does not measure the overall quality of a league or capture changes in competitiveness throughout the season.
 
 ## Regression
 
@@ -152,8 +153,6 @@ Work in progress.
     │   └── league-competitiveness.ipynb
     ├── Regression/
     │   └── linear-regression.ipynb
-    ├── match-data-columns.md
-    ├── player-data-columns.md
     ├── .gitignore
     └── README.md
 
@@ -166,25 +165,13 @@ Work in progress.
 - Seaborn
 - Jupyter Notebook
 
-## Running the Notebooks
-
-Download the datasets from their respective sources and place them inside a `data/` folder in the root directory.
-
-Install the required libraries:
-
-    pip install pandas numpy matplotlib seaborn jupyter
-
-The column descriptions are available in:
-
-- [Match Data Columns](match-data-columns.md)
-- [Player Data Columns](player-data-columns.md)
-
 ## Upcoming
 
 - Linear regression
 - Logistic regression
 - Model evaluation
+- Regularization
 
 ## Status
 
-All five EDA notebooks are complete. Currently moving towards regression and statistical modelling.
+All five exploratory data analysis notebooks are complete. The next phase focuses on regression and statistical modelling using football data.
