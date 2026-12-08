@@ -1,6 +1,6 @@
 # Football Data Analysis
 
-Analysis of the 2025-26 football season across Europe's top five leagues using Python and Pandas.
+Analysis of the 2025–26 football season across Europe's top five leagues using Python and Pandas.
 
 ## Data
 
@@ -37,6 +37,8 @@ Match-level statistics including:
 
 Source: Football-Data.co.uk
 
+The original datasets are not included in the repository due to data usage and redistribution restrictions.
+
 ## Player Analysis
 
 `player-analysis.ipynb`
@@ -65,14 +67,14 @@ This section analyzes patterns within individual matches and factors associated 
 
 `team-level-analysis.ipynb`
 
-This section transforms match data into a team-level format for further analysis.
+This section transforms match data into a team-level format, representing each match from both teams' perspectives.
 
-Planned analyses include:
-
-- Comeback kings
-- Protecting leads
-- Home and away performance
-- Head-to-head and opponent-based analysis
+- Remontada Kings — teams with the most comeback wins
+- Comparison of comebacks across leagues
+- Most dominant match performances
+- Head-to-head dominance based on wins and aggregate goal difference
+- Closest head-to-head matchups
+- Visualization of team-wise and league-wise comebacks
 
 ## League-Level Analysis
 
@@ -93,21 +95,31 @@ This section compares teams and performance across Europe's top five leagues.
 
 This section tracks cumulative points throughout the season to analyze how league races developed over time.
 
-The current analysis focuses on the La Liga title race. It plots cumulative points and each contender's points gap to the league leader for Barcelona, Real Madrid, and Atletico Madrid, and compares the teams' point progression across the season with a box plot.
+- Cumulative points progression
+- La Liga title race analysis
+- Points gap from the league leader
+- Distribution of cumulative points
+- Comparison of title races across Europe's top five leagues
+- Points difference between eventual winners and runners-up
 
 ## Tools
 
-Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
 ## Upcoming
 
+- Linear regression
+- Logistic regression
+- Model evaluation
 - Interactive data visualization using Plotly
-- Descriptive statistical analysis
 - Deeper analysis of attacking and defensive performance
-- European qualification and relegation races across the leagues
-- Team-level analysis including comebacks and opponent matchups
+- European qualification and relegation races across leagues
 - FC Barcelona case study
 
 ## Status
 
-Work in progress. The project will continue to expand as new data analysis and visualization concepts are learned.
+Work in progress. The project will continue to expand as new data analysis, visualization and statistical modelling concepts are applied.
