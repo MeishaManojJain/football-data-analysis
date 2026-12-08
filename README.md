@@ -24,7 +24,9 @@ Player-level statistics including:
 - Defensive statistics
 - Goalkeeping statistics
 
-Source: Kaggle
+Source: [Football Players Stats 2025 - 2026, Kaggle](https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026)
+
+Dataset provided by Hubert Sidorowicz.
 
 ### Match Data
 
@@ -39,7 +41,7 @@ Match-level statistics including:
 
 Source: [Football-Data.co.uk](https://www.football-data.co.uk/)
 
-The original datasets are not included in the repository due to data usage and redistribution restrictions.
+The player dataset is included under the MIT License. The match datasets are not included and can be obtained from Football-Data.co.uk.
 
 ## Exploratory Data Analysis (EDA)
 
