@@ -1,12 +1,13 @@
-# Football Data Analysis
+# Football Data Analysis (2025–26)
 
-Analysis of the 2025–26 football season across Europe's top five leagues using Python, Pandas and statistical data analysis.
+A personal data science project exploring football across Europe's top five
+leagues using player-level and match-level data.
 
-The project is divided into two parts: Exploratory Data Analysis (EDA) and Regression.
+The project covers the complete workflow from raw data preprocessing and
+data transformation to exploratory data analysis, statistical comparisons
+and predictive modelling.
 
-## Data
-
-The project covers five leagues, 96 teams and 1,752 league matches.
+## Leagues Covered
 
 - Premier League
 - La Liga
@@ -14,166 +15,201 @@ The project covers five leagues, 96 teams and 1,752 league matches.
 - Serie A
 - Ligue 1
 
-### Player Data
+## Data Sources
 
-Player-level statistics including:
+- Player Data: [Football Players Stats 2025–2026 (Kaggle)](https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026)
+- Match Data: [OpenFootball (2025–26)](https://github.com/openfootball/football.json/tree/master/2025-26) — Public Domain (CC0)
 
-- Goals and assists
-- Shooting statistics
-- Playing time
-- Defensive statistics
-- Goalkeeping statistics
+## Project Workflow
 
-Source: [Football Players Stats 2025 - 2026, Kaggle](https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026)
+### 1. Data Collection and Preprocessing
 
-Dataset provided by Hubert Sidorowicz.
+The raw match datasets were collected in JSON format for all five leagues.
 
-### Match Data
+A separate preprocessing notebook was created to prepare the datasets
+for further analysis.
 
-Match-level statistics including:
+The preprocessing involved:
 
-- Full-time and half-time results
-- Goals
-- Shots and shots on target
-- Fouls
-- Corners
-- Yellow and red cards
+- Exploring the structure of nested JSON datasets.
+- Identifying inconsistent score formats.
+- Handling missing values and exceptional match records.
+- Flattening nested data into structured DataFrames.
+- Standardizing column names across all five leagues.
+- Deriving half-time and full-time match results.
+- Exporting cleaned datasets into separate CSV files.
 
-Source: [Football-Data.co.uk](https://www.football-data.co.uk/)
+The original JSON files and processed CSV files are stored separately
+to preserve the raw data and maintain reproducibility.
 
-The player dataset is included under the MIT License. The match datasets are not included and can be obtained from Football-Data.co.uk.
+### 2. Data Transformation and Feature Engineering
 
-## Exploratory Data Analysis (EDA)
+Each EDA notebook performs its own data transformations based on the
+requirements of the analysis.
 
-### Player-Level Analysis
+These include:
 
-[player-analysis.ipynb](EDA/player-analysis.ipynb)
+- Filtering relevant columns and combining datasets across leagues.
+- Calculating per-90-minute player statistics.
+- Applying minimum playing-time thresholds for player comparisons.
+- Transforming match-level records into team-level records.
+- Deriving wins, draws, losses, points and goal differences.
+- Reconstructing league tables from individual match results.
+- Calculating cumulative points throughout the season.
+- Normalizing points to account for different league sizes.
+- Creating weighted metrics for league competitiveness.
+- Categorizing matches based on local kick-off times.
 
-- Overall and league-wise top goalscorers
-- Non-penalty goals
-- Goals per 90 minutes
-- Comparison of goals per 90 at different playing-time thresholds
-- Distribution of minutes played among forwards
-- Descriptive statistics, skewness and quantile analysis
-- Relationship between playing time and goalscoring performance
-- Comparison of goalscoring distributions across leagues using KDE and joint plots
+Rather than using a single transformed dataset for every analysis,
+each notebook prepares the data according to its analytical objective.
 
-### Match-Level Analysis
+### 3. Exploratory Data Analysis
 
-[match-level-analysis.ipynb](EDA/match-level-analysis.ipynb)
+#### Player-Level Analysis
 
-- Home advantage
-- Shots and match results
-- Finishing efficiency
-- Half-time leads and comebacks
-- Smash-and-grab wins
-- Physicality across leagues
+- Player performance across Europe's top five leagues.
+- Goals, assists and per-90 statistics.
+- Relationship between playing time and performance.
+- Effect of minimum playing-time thresholds on player comparisons.
+- Distribution of player performance metrics.
 
-### Team-Level Analysis
+#### Match-Level Analysis
 
-[team-level-analysis.ipynb](EDA/team-level-analysis.ipynb)
+- Home advantage in football.
+- Comparison of home and away goal-scoring averages.
+- Importance of half-time leads.
+- Comeback frequencies.
+- Match entertainment across different kick-off times.
+- Comparison of entertainment scores using mean, standard deviation
+  and KDE plots.
 
-Match data is transformed into a team-level format, representing each match from both teams' perspectives.
+#### Team-Level Analysis
 
-- Remontada Kings — teams with the most comeback wins
-- Comparison of comebacks across leagues
-- Most dominant match performances
-- Head-to-head dominance based on wins and aggregate goal difference
-- Closest head-to-head matchups
-- Visualization of team-wise and league-wise comebacks
+- Cumulative points progression throughout the season.
+- Comeback performances across teams and leagues.
+- Most dominant match performances.
+- Head-to-head dominance.
+- Closest head-to-head matchups.
 
-### League-Level Analysis
+#### League-Level Analysis
 
-[league-level-analysis.ipynb](EDA/league-level-analysis.ipynb)
+- Construction of league tables from match results.
+- Comparison of attacking and defensive performance across leagues.
+- Average goals scored per match.
+- Identification of the strongest attacking and defensive teams.
 
-- League standings and league toppers
-- Goals scored across leagues
-- Average goals scored per team per match
-- Highest-scoring teams
-- Lowest-conceding teams
-- Goal difference comparisons
-- Per-match comparisons to account for differences in season length
+#### League Competitiveness
 
-### League Competitiveness
+A custom League Competitiveness Index (LCI) was developed to compare
+competitiveness across Europe's top five leagues based on three factors:
 
-[league-competitiveness.ipynb](EDA/league-competitiveness.ipynb)
+- Title race competitiveness.
+- European qualification competitiveness.
+- Relegation battle competitiveness.
 
-- Cumulative points progression throughout the season
-- La Liga title race analysis
-- Points gap from the league leader
-- Distribution of cumulative points
-- Comparison of title races across the five leagues
-- Development of a custom League Competitiveness Index (LCI)
-- Adjustment for differences in season length
-- Reverse min-max normalization
-- Overall league competitiveness ranking
+Points are adjusted to account for different numbers of matches played.
+Weighted points differences and reverse min-max normalization are
+then used to construct comparable competitiveness scores.
 
-The LCI was developed using three components:
+### 4. Statistical Analysis and Visualization
 
-- Title race
-- European qualification battle
-- Relegation battle
+Statistical techniques and visualizations used throughout the project include:
 
-Different formulas, weights and hypothetical scenarios were tested before selecting the final scoring functions. The three scores were then normalized and averaged to calculate the overall LCI.
+- Descriptive statistics.
+- Mean and standard deviation.
+- Distribution analysis.
+- Quantiles and playing-time thresholds.
+- Histograms and KDE plots.
+- Boxplots.
+- Scatter plots.
+- Cumulative points plots.
+- Min-max and reverse min-max normalization.
+- Weighted scoring.
+
+### 5. Regression and Predictive Modelling
+
+Following the exploratory analysis, the next stage of the project
+focuses on applying regression and machine learning techniques to
+football data.
+
+Potential applications include predicting match outcomes using
+historical team performance and recent form.
+
+This stage is currently in development.
+
+## League Competitiveness Index (LCI)
+
+| League | LCI Score |
+|---|---:|
+| La Liga | 80.80 |
+| Ligue 1 | 73.17 |
+| Premier League | 66.35 |
+| Serie A | 35.59 |
+| Bundesliga | 26.05 |
+
+Higher scores indicate greater competitiveness according to the
+defined methodology.
 
 ## Key Findings
 
-- Goals per 90 minutes can be misleading for players with very little playing time. Applying a minimum playing-time threshold reduces the influence of extreme values.
-- Bundesliga had the largest final points gap between the winner and runner-up, while Ligue 1 had the smallest.
-- La Liga ranked first in the custom League Competitiveness Index.
-- Ligue 1 ranked second, contrary to my initial expectations.
-- Looking at the title race alone does not necessarily give a complete picture of league competitiveness.
-
-### League Competitiveness Index (2025–26)
-
-| Rank | League | LCI |
-|---|---|---:|
-| 1 | La Liga | 80.80 |
-| 2 | Ligue 1 | 73.17 |
-| 3 | Premier League | 66.35 |
-| 4 | Serie A | 35.59 |
-| 5 | Bundesliga | 26.05 |
-
-The LCI measures relative competitiveness based on final league standings. It does not measure the overall quality of a league or capture changes in competitiveness throughout the season.
-
-## Regression
-
-### Linear Regression
-
-[linear-regression.ipynb](Regression/linear-regression.ipynb)
-
-Work in progress.
+- Home teams win more frequently and score more goals than away teams.
+- Teams leading at half-time win approximately 75% of those matches.
+- Early kick-offs have the lowest average Entertainment Score (2.32).
+- Afternoon, evening and night matches have similar average Entertainment
+  Scores of 2.79, 2.79 and 2.77 respectively.
+- Evening matches exhibit the greatest variability in entertainment scores.
+- La Liga ranks highest in overall league competitiveness according to
+  the LCI.
 
 ## Repository Structure
 
-    football-data-analysis/
-    ├── EDA/
-    │   ├── player-analysis.ipynb
-    │   ├── match-level-analysis.ipynb
-    │   ├── team-level-analysis.ipynb
-    │   ├── league-level-analysis.ipynb
-    │   └── league-competitiveness.ipynb
-    ├── Regression/
-    │   └── linear-regression.ipynb
-    ├── .gitignore
-    └── README.md
+```text
+football-data-analysis/
+├── data/
+│   ├── match_data/
+│   │   ├── processed/
+│   │   │   ├── england.csv
+│   │   │   ├── france.csv
+│   │   │   ├── germany.csv
+│   │   │   ├── italy.csv
+│   │   │   └── spain.csv
+│   │   └── raw/
+│   │       ├── england.json
+│   │       ├── france.json
+│   │       ├── germany.json
+│   │       ├── italy.json
+│   │       └── spain.json
+│   └── player_data/
+│       ├── players_data_light-2025_2026.csv
+│       └── players_data-2025_2026.csv
+├── EDA/
+│   ├── league-competitiveness.ipynb
+│   ├── league-level-analysis.ipynb
+│   ├── match-level-analysis.ipynb
+│   ├── player-analysis.ipynb
+│   └── team-level-analysis.ipynb
+├── Preprocessing/
+│   └── match-data-cleaning.ipynb
+├── Regression/
+│   └── linear-regression.ipynb
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
 
-## Tools
+## Tools and Libraries
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+Python, NumPy, Pandas, Matplotlib, Seaborn, SciPy and Jupyter Notebook.
 
-## Upcoming
+Dependencies are listed in `requirements.txt`.
 
-- Linear regression
-- Logistic regression
-- Model evaluation
+The notebooks use relative dataset paths and should be executed
+with their respective notebook folders as the working directory.
+
+## Upcoming Work
+
+- Linear Regression
+- Logistic Regression
+- Feature Engineering for Predictive Modelling
+- Model Evaluation
 - Regularization
-
-## Status
-
-All five exploratory data analysis notebooks are complete. The next phase focuses on regression and statistical modelling using football data.

@@ -1,0 +1,307 @@
+Round,Date,Time,HomeTeam,AwayTeam,Status,FTHG,FTAG,HTHG,HTAG,FTR,HTR
+Matchday 1,2025-08-15,20:45,Stade Rennais FC 1901,Olympique de Marseille,completed,1,0,0.0,0.0,H,D
+Matchday 1,2025-08-16,17:00,Racing Club de Lens,Olympique Lyonnais,completed,0,1,0.0,1.0,A,A
+Matchday 1,2025-08-16,19:00,AS Monaco FC,Le Havre AC,completed,3,1,1.0,0.0,H,H
+Matchday 1,2025-08-16,21:05,OGC Nice,Toulouse FC,completed,0,1,0.0,0.0,A,D
+Matchday 1,2025-08-17,15:00,Stade Brestois 29,Lille OSC,completed,3,3,1.0,2.0,D,A
+Matchday 1,2025-08-17,17:15,AJ Auxerre,FC Lorient,completed,1,0,0.0,0.0,H,D
+Matchday 1,2025-08-17,17:15,FC Metz,RC Strasbourg Alsace,completed,0,1,0.0,0.0,A,D
+Matchday 1,2025-08-17,17:15,Angers SCO,Paris FC,completed,1,0,1.0,0.0,H,H
+Matchday 1,2025-08-17,20:45,FC Nantes,Paris Saint-Germain FC,completed,0,1,0.0,0.0,A,D
+Matchday 2,2025-08-22,20:45,Paris Saint-Germain FC,Angers SCO,completed,1,0,0.0,0.0,H,D
+Matchday 2,2025-08-23,17:00,Olympique de Marseille,Paris FC,completed,5,2,2.0,1.0,H,H
+Matchday 2,2025-08-23,19:00,OGC Nice,AJ Auxerre,completed,3,1,2.0,1.0,H,H
+Matchday 2,2025-08-23,21:05,Olympique Lyonnais,FC Metz,completed,3,0,2.0,0.0,H,H
+Matchday 2,2025-08-24,15:00,FC Lorient,Stade Rennais FC 1901,completed,4,0,1.0,0.0,H,H
+Matchday 2,2025-08-24,17:15,Le Havre AC,Racing Club de Lens,completed,1,2,1.0,2.0,A,A
+Matchday 2,2025-08-24,17:15,Toulouse FC,Stade Brestois 29,completed,2,0,0.0,0.0,H,D
+Matchday 2,2025-08-24,17:15,RC Strasbourg Alsace,FC Nantes,completed,1,0,0.0,0.0,H,D
+Matchday 2,2025-08-24,20:45,Lille OSC,AS Monaco FC,completed,1,0,0.0,0.0,H,D
+Matchday 3,2025-08-29,20:45,Racing Club de Lens,Stade Brestois 29,completed,3,1,0.0,1.0,H,A
+Matchday 3,2025-08-30,17:00,FC Lorient,Lille OSC,completed,1,7,0.0,0.0,A,D
+Matchday 3,2025-08-30,19:00,FC Nantes,AJ Auxerre,completed,1,0,1.0,0.0,H,H
+Matchday 3,2025-08-30,21:05,Toulouse FC,Paris Saint-Germain FC,completed,3,6,1.0,4.0,A,A
+Matchday 3,2025-08-31,15:00,Angers SCO,Stade Rennais FC 1901,completed,1,1,0.0,1.0,D,A
+Matchday 3,2025-08-31,17:15,Le Havre AC,OGC Nice,completed,3,1,1.0,0.0,H,H
+Matchday 3,2025-08-31,17:15,AS Monaco FC,RC Strasbourg Alsace,completed,3,2,1.0,0.0,H,H
+Matchday 3,2025-08-31,17:15,Paris FC,FC Metz,completed,3,2,1.0,1.0,H,D
+Matchday 3,2025-08-31,20:45,Olympique Lyonnais,Olympique de Marseille,completed,1,0,0.0,0.0,H,D
+Matchday 4,2025-09-12,20:45,Olympique de Marseille,FC Lorient,completed,4,0,3.0,0.0,H,H
+Matchday 4,2025-09-13,17:00,OGC Nice,FC Nantes,completed,1,0,0.0,0.0,H,D
+Matchday 4,2025-09-13,21:05,AJ Auxerre,AS Monaco FC,completed,1,2,0.0,1.0,A,A
+Matchday 4,2025-09-14,15:00,Lille OSC,Toulouse FC,completed,2,1,0.0,0.0,H,D
+Matchday 4,2025-09-14,17:15,FC Metz,Angers SCO,completed,1,1,1.0,0.0,D,H
+Matchday 4,2025-09-14,17:15,Paris Saint-Germain FC,Racing Club de Lens,completed,2,0,1.0,0.0,H,H
+Matchday 4,2025-09-14,17:15,RC Strasbourg Alsace,Le Havre AC,completed,1,0,0.0,0.0,H,D
+Matchday 4,2025-09-14,17:15,Stade Brestois 29,Paris FC,completed,1,2,0.0,2.0,A,A
+Matchday 4,2025-09-14,20:45,Stade Rennais FC 1901,Olympique Lyonnais,completed,3,1,0.0,1.0,H,A
+Matchday 5,2025-09-19,20:45,Olympique Lyonnais,Angers SCO,completed,1,0,0.0,0.0,H,D
+Matchday 5,2025-09-20,17:00,FC Nantes,Stade Rennais FC 1901,completed,2,2,0.0,2.0,D,A
+Matchday 5,2025-09-20,19:00,Stade Brestois 29,OGC Nice,completed,4,1,2.0,1.0,H,H
+Matchday 5,2025-09-20,21:05,Racing Club de Lens,Lille OSC,completed,3,0,2.0,0.0,H,H
+Matchday 5,2025-09-21,15:00,Paris FC,RC Strasbourg Alsace,completed,2,3,0.0,1.0,A,A
+Matchday 5,2025-09-21,17:15,Le Havre AC,FC Lorient,completed,1,1,0.0,1.0,D,A
+Matchday 5,2025-09-21,17:15,AJ Auxerre,Toulouse FC,completed,1,0,1.0,0.0,H,H
+Matchday 5,2025-09-21,17:15,AS Monaco FC,FC Metz,completed,5,2,1.0,1.0,H,D
+Matchday 5,2025-09-22,20:00,Olympique de Marseille,Paris Saint-Germain FC,completed,1,0,1.0,0.0,H,H
+Matchday 6,2025-09-26,20:45,RC Strasbourg Alsace,Olympique de Marseille,completed,1,2,0.0,0.0,A,D
+Matchday 6,2025-09-27,17:00,FC Lorient,AS Monaco FC,completed,3,1,1.0,0.0,H,H
+Matchday 6,2025-09-27,19:00,Toulouse FC,FC Nantes,completed,2,2,0.0,1.0,D,A
+Matchday 6,2025-09-27,21:05,Paris Saint-Germain FC,AJ Auxerre,completed,2,0,1.0,0.0,H,H
+Matchday 6,2025-09-28,15:00,OGC Nice,Paris FC,completed,1,1,1.0,0.0,D,H
+Matchday 6,2025-09-28,17:15,FC Metz,Le Havre AC,completed,0,0,0.0,0.0,D,D
+Matchday 6,2025-09-28,17:15,Lille OSC,Olympique Lyonnais,completed,0,1,0.0,1.0,A,A
+Matchday 6,2025-09-28,17:15,Angers SCO,Stade Brestois 29,completed,0,2,0.0,2.0,A,A
+Matchday 6,2025-09-28,20:45,Stade Rennais FC 1901,Racing Club de Lens,completed,0,0,0.0,0.0,D,D
+Matchday 7,2025-10-03,20:45,Paris FC,FC Lorient,completed,2,0,2.0,0.0,H,H
+Matchday 7,2025-10-04,17:00,FC Metz,Olympique de Marseille,completed,0,3,0.0,0.0,A,D
+Matchday 7,2025-10-04,19:00,Stade Brestois 29,FC Nantes,completed,0,0,0.0,0.0,D,D
+Matchday 7,2025-10-04,21:05,AJ Auxerre,Racing Club de Lens,completed,1,2,0.0,1.0,A,A
+Matchday 7,2025-10-05,15:00,Olympique Lyonnais,Toulouse FC,completed,1,2,1.0,0.0,A,H
+Matchday 7,2025-10-05,17:15,RC Strasbourg Alsace,Angers SCO,completed,5,0,1.0,0.0,H,H
+Matchday 7,2025-10-05,17:15,Le Havre AC,Stade Rennais FC 1901,completed,2,2,1.0,2.0,D,A
+Matchday 7,2025-10-05,17:15,AS Monaco FC,OGC Nice,completed,2,2,1.0,2.0,D,A
+Matchday 7,2025-10-05,20:45,Lille OSC,Paris Saint-Germain FC,completed,1,1,0.0,0.0,D,D
+Matchday 8,2025-10-17,20:45,Paris Saint-Germain FC,RC Strasbourg Alsace,completed,3,3,1.0,2.0,D,A
+Matchday 8,2025-10-18,17:00,OGC Nice,Olympique Lyonnais,completed,3,2,2.0,1.0,H,H
+Matchday 8,2025-10-18,19:00,Angers SCO,AS Monaco FC,completed,1,1,0.0,0.0,D,D
+Matchday 8,2025-10-18,21:05,Olympique de Marseille,Le Havre AC,completed,6,2,1.0,1.0,H,D
+Matchday 8,2025-10-19,15:00,Racing Club de Lens,Paris FC,completed,2,1,1.0,1.0,H,D
+Matchday 8,2025-10-19,17:15,FC Lorient,Stade Brestois 29,completed,3,3,1.0,2.0,D,A
+Matchday 8,2025-10-19,17:15,Toulouse FC,FC Metz,completed,4,0,2.0,0.0,H,H
+Matchday 8,2025-10-19,17:15,Stade Rennais FC 1901,AJ Auxerre,completed,2,2,1.0,1.0,D,D
+Matchday 8,2025-10-19,20:45,FC Nantes,Lille OSC,completed,0,2,0.0,1.0,A,A
+Matchday 9,2025-10-24,20:45,Paris FC,FC Nantes,completed,1,2,1.0,2.0,A,A
+Matchday 9,2025-10-25,17:00,Stade Brestois 29,Paris Saint-Germain FC,completed,0,3,0.0,2.0,A,A
+Matchday 9,2025-10-25,19:00,AS Monaco FC,Toulouse FC,completed,1,0,1.0,0.0,H,H
+Matchday 9,2025-10-25,21:05,Racing Club de Lens,Olympique de Marseille,completed,2,1,1.0,1.0,H,D
+Matchday 9,2025-10-26,15:00,Lille OSC,FC Metz,completed,6,1,2.0,0.0,H,H
+Matchday 9,2025-10-26,17:15,AJ Auxerre,Le Havre AC,completed,0,1,0.0,0.0,A,D
+Matchday 9,2025-10-26,17:15,Angers SCO,FC Lorient,completed,2,0,1.0,0.0,H,H
+Matchday 9,2025-10-26,17:15,Stade Rennais FC 1901,OGC Nice,completed,1,2,0.0,2.0,A,A
+Matchday 9,2025-10-26,20:45,Olympique Lyonnais,RC Strasbourg Alsace,completed,2,1,1.0,1.0,H,D
+Matchday 10,2025-10-29,19:00,Le Havre AC,Stade Brestois 29,completed,1,0,0.0,0.0,H,D
+Matchday 10,2025-10-29,19:00,FC Lorient,Paris Saint-Germain FC,completed,1,1,0.0,0.0,D,D
+Matchday 10,2025-10-29,19:00,FC Metz,Racing Club de Lens,completed,2,0,0.0,0.0,H,D
+Matchday 10,2025-10-29,19:00,OGC Nice,Lille OSC,completed,2,0,1.0,0.0,H,H
+Matchday 10,2025-10-29,21:05,FC Nantes,AS Monaco FC,completed,3,5,2.0,2.0,A,D
+Matchday 10,2025-10-29,21:05,Paris FC,Olympique Lyonnais,completed,3,3,0.0,1.0,D,A
+Matchday 10,2025-10-29,21:05,Toulouse FC,Stade Rennais FC 1901,completed,2,2,0.0,0.0,D,D
+Matchday 10,2025-10-29,21:05,Olympique de Marseille,Angers SCO,completed,2,2,0.0,1.0,D,A
+Matchday 10,2025-10-29,21:05,RC Strasbourg Alsace,AJ Auxerre,completed,3,0,0.0,0.0,H,D
+Matchday 11,2025-11-01,17:00,Paris Saint-Germain FC,OGC Nice,completed,1,0,0.0,0.0,H,D
+Matchday 11,2025-11-01,19:00,AS Monaco FC,Paris FC,completed,0,1,0.0,0.0,A,D
+Matchday 11,2025-11-01,21:05,AJ Auxerre,Olympique de Marseille,completed,0,1,0.0,1.0,A,A
+Matchday 11,2025-11-02,15:00,Stade Rennais FC 1901,RC Strasbourg Alsace,completed,4,1,2.0,0.0,H,H
+Matchday 11,2025-11-02,17:15,FC Nantes,FC Metz,completed,0,2,0.0,0.0,A,D
+Matchday 11,2025-11-02,17:15,Toulouse FC,Le Havre AC,completed,0,0,0.0,0.0,D,D
+Matchday 11,2025-11-02,17:15,Lille OSC,Angers SCO,completed,1,0,1.0,0.0,H,H
+Matchday 11,2025-11-02,17:15,Racing Club de Lens,FC Lorient,completed,3,0,1.0,0.0,H,H
+Matchday 11,2025-11-02,20:45,Stade Brestois 29,Olympique Lyonnais,completed,0,0,0.0,0.0,D,D
+Matchday 12,2025-11-07,20:45,Paris FC,Stade Rennais FC 1901,completed,0,1,0.0,0.0,A,D
+Matchday 12,2025-11-08,17:00,Olympique de Marseille,Stade Brestois 29,completed,3,0,2.0,0.0,H,H
+Matchday 12,2025-11-08,19:00,Le Havre AC,FC Nantes,completed,1,1,0.0,1.0,D,A
+Matchday 12,2025-11-08,21:05,AS Monaco FC,Racing Club de Lens,completed,1,4,1.0,3.0,A,A
+Matchday 12,2025-11-09,15:00,FC Lorient,Toulouse FC,completed,1,1,1.0,0.0,D,H
+Matchday 12,2025-11-09,17:15,FC Metz,OGC Nice,completed,2,1,0.0,1.0,H,A
+Matchday 12,2025-11-09,17:15,RC Strasbourg Alsace,Lille OSC,completed,2,0,1.0,0.0,H,H
+Matchday 12,2025-11-09,17:15,Angers SCO,AJ Auxerre,completed,2,0,0.0,0.0,H,D
+Matchday 12,2025-11-09,20:45,Olympique Lyonnais,Paris Saint-Germain FC,completed,2,3,1.0,2.0,A,A
+Matchday 13,2025-11-21,20:45,OGC Nice,Olympique de Marseille,completed,1,5,0.0,2.0,A,A
+Matchday 13,2025-11-22,17:00,Racing Club de Lens,RC Strasbourg Alsace,completed,1,0,0.0,0.0,H,D
+Matchday 13,2025-11-22,19:00,Stade Rennais FC 1901,AS Monaco FC,completed,4,1,1.0,0.0,H,H
+Matchday 13,2025-11-22,21:05,Paris Saint-Germain FC,Le Havre AC,completed,3,0,1.0,0.0,H,H
+Matchday 13,2025-11-23,15:00,AJ Auxerre,Olympique Lyonnais,completed,0,0,0.0,0.0,D,D
+Matchday 13,2025-11-23,17:15,FC Nantes,FC Lorient,completed,1,1,0.0,1.0,D,A
+Matchday 13,2025-11-23,17:15,Toulouse FC,Angers SCO,completed,0,1,0.0,1.0,A,A
+Matchday 13,2025-11-23,17:15,Stade Brestois 29,FC Metz,completed,3,2,1.0,1.0,H,D
+Matchday 13,2025-11-23,20:45,Lille OSC,Paris FC,completed,4,2,1.0,1.0,H,D
+Matchday 14,2025-11-28,20:45,FC Metz,Stade Rennais FC 1901,completed,0,1,0.0,1.0,A,A
+Matchday 14,2025-11-29,17:00,AS Monaco FC,Paris Saint-Germain FC,completed,1,0,0.0,0.0,H,D
+Matchday 14,2025-11-29,19:00,Paris FC,AJ Auxerre,completed,1,1,1.0,1.0,D,D
+Matchday 14,2025-11-29,21:05,Olympique de Marseille,Toulouse FC,completed,2,2,0.0,1.0,D,A
+Matchday 14,2025-11-30,15:00,RC Strasbourg Alsace,Stade Brestois 29,completed,1,2,1.0,0.0,A,H
+Matchday 14,2025-11-30,17:15,Le Havre AC,Lille OSC,completed,0,1,0.0,0.0,A,D
+Matchday 14,2025-11-30,17:15,FC Lorient,OGC Nice,completed,3,1,2.0,1.0,H,H
+Matchday 14,2025-11-30,17:15,Angers SCO,Racing Club de Lens,completed,1,2,0.0,1.0,A,A
+Matchday 14,2025-11-30,20:45,Olympique Lyonnais,FC Nantes,completed,3,0,0.0,0.0,H,D
+Matchday 15,2025-12-05,19:00,Stade Brestois 29,AS Monaco FC,completed,1,0,1.0,0.0,H,H
+Matchday 15,2025-12-05,21:00,Lille OSC,Olympique de Marseille,completed,1,0,1.0,0.0,H,H
+Matchday 15,2025-12-06,17:00,FC Nantes,Racing Club de Lens,completed,1,2,1.0,1.0,A,D
+Matchday 15,2025-12-06,19:00,Toulouse FC,RC Strasbourg Alsace,completed,1,0,1.0,0.0,H,H
+Matchday 15,2025-12-06,21:05,Paris Saint-Germain FC,Stade Rennais FC 1901,completed,5,0,2.0,0.0,H,H
+Matchday 15,2025-12-07,15:00,OGC Nice,Angers SCO,completed,0,1,0.0,1.0,A,A
+Matchday 15,2025-12-07,17:15,Le Havre AC,Paris FC,completed,0,0,0.0,0.0,D,D
+Matchday 15,2025-12-07,17:15,AJ Auxerre,FC Metz,completed,3,1,2.0,1.0,H,H
+Matchday 15,2025-12-07,20:45,FC Lorient,Olympique Lyonnais,completed,1,0,1.0,0.0,H,H
+Matchday 16,2025-12-12,20:45,Angers SCO,FC Nantes,completed,4,1,1.0,0.0,H,H
+Matchday 16,2025-12-13,17:00,Stade Rennais FC 1901,Stade Brestois 29,completed,3,1,2.0,1.0,H,H
+Matchday 16,2025-12-13,19:00,FC Metz,Paris Saint-Germain FC,completed,2,3,1.0,2.0,A,A
+Matchday 16,2025-12-13,21:05,Paris FC,Toulouse FC,completed,0,3,0.0,2.0,A,A
+Matchday 16,2025-12-14,15:00,Olympique Lyonnais,Le Havre AC,completed,1,0,0.0,0.0,H,D
+Matchday 16,2025-12-14,17:15,AJ Auxerre,Lille OSC,completed,3,4,0.0,1.0,A,A
+Matchday 16,2025-12-14,17:15,RC Strasbourg Alsace,FC Lorient,completed,0,0,0.0,0.0,D,D
+Matchday 16,2025-12-14,17:15,Racing Club de Lens,OGC Nice,completed,2,0,1.0,0.0,H,H
+Matchday 16,2025-12-14,20:45,Olympique de Marseille,AS Monaco FC,completed,1,0,0.0,0.0,H,D
+Matchday 17,2026-01-02,20:45,Toulouse FC,Racing Club de Lens,completed,0,3,0.0,0.0,A,D
+Matchday 17,2026-01-03,17:00,AS Monaco FC,Olympique Lyonnais,completed,1,3,1.0,1.0,A,D
+Matchday 17,2026-01-03,19:00,OGC Nice,RC Strasbourg Alsace,completed,1,1,0.0,1.0,D,A
+Matchday 17,2026-01-03,21:05,Lille OSC,Stade Rennais FC 1901,completed,0,2,0.0,0.0,A,D
+Matchday 17,2026-01-04,15:00,Olympique de Marseille,FC Nantes,completed,0,2,0.0,1.0,A,A
+Matchday 17,2026-01-04,17:15,Le Havre AC,Angers SCO,completed,2,1,1.0,0.0,H,H
+Matchday 17,2026-01-04,17:15,FC Lorient,FC Metz,completed,1,1,0.0,1.0,D,A
+Matchday 17,2026-01-04,17:15,Stade Brestois 29,AJ Auxerre,completed,2,0,1.0,0.0,H,H
+Matchday 17,2026-01-04,20:45,Paris Saint-Germain FC,Paris FC,completed,2,1,1.0,0.0,H,H
+Matchday 18,2026-01-16,19:00,AS Monaco FC,FC Lorient,completed,1,3,0.0,0.0,A,D
+Matchday 18,2026-01-16,21:00,Paris Saint-Germain FC,Lille OSC,completed,3,0,1.0,0.0,H,H
+Matchday 18,2026-01-17,17:00,Racing Club de Lens,AJ Auxerre,completed,1,0,0.0,0.0,H,D
+Matchday 18,2026-01-17,19:00,Toulouse FC,OGC Nice,completed,5,1,2.0,0.0,H,H
+Matchday 18,2026-01-17,21:05,Angers SCO,Olympique de Marseille,completed,2,5,1.0,4.0,A,A
+Matchday 18,2026-01-18,15:00,RC Strasbourg Alsace,FC Metz,completed,2,1,2.0,1.0,H,H
+Matchday 18,2026-01-18,17:15,FC Nantes,Paris FC,completed,1,2,0.0,1.0,A,A
+Matchday 18,2026-01-18,17:15,Stade Rennais FC 1901,Le Havre AC,completed,1,1,0.0,0.0,D,D
+Matchday 18,2026-01-18,20:45,Olympique Lyonnais,Stade Brestois 29,completed,2,1,2.0,0.0,H,H
+Matchday 19,2026-01-23,20:00,AJ Auxerre,Paris Saint-Germain FC,completed,0,1,0.0,0.0,A,D
+Matchday 19,2026-01-24,17:00,Stade Rennais FC 1901,FC Lorient,completed,0,2,0.0,1.0,A,A
+Matchday 19,2026-01-24,19:00,Le Havre AC,AS Monaco FC,completed,0,0,0.0,0.0,D,D
+Matchday 19,2026-01-24,21:05,Olympique de Marseille,Racing Club de Lens,completed,3,1,2.0,0.0,H,H
+Matchday 19,2026-01-25,15:00,FC Nantes,OGC Nice,completed,1,4,1.0,3.0,A,A
+Matchday 19,2026-01-25,17:15,FC Metz,Olympique Lyonnais,completed,2,5,1.0,4.0,A,A
+Matchday 19,2026-01-25,17:15,Paris FC,Angers SCO,completed,0,0,0.0,0.0,D,D
+Matchday 19,2026-01-25,17:15,Stade Brestois 29,Toulouse FC,completed,0,2,0.0,2.0,A,A
+Matchday 19,2026-01-25,20:45,Lille OSC,RC Strasbourg Alsace,completed,1,4,0.0,2.0,A,A
+Matchday 20,2026-01-30,20:45,Racing Club de Lens,Le Havre AC,completed,1,0,1.0,0.0,H,H
+Matchday 20,2026-01-31,17:00,Paris FC,Olympique de Marseille,completed,2,2,0.0,1.0,D,A
+Matchday 20,2026-01-31,19:00,FC Lorient,FC Nantes,completed,2,1,1.0,0.0,H,H
+Matchday 20,2026-01-31,21:05,AS Monaco FC,Stade Rennais FC 1901,completed,4,0,1.0,0.0,H,H
+Matchday 20,2026-02-01,15:00,Olympique Lyonnais,Lille OSC,completed,1,0,1.0,0.0,H,H
+Matchday 20,2026-02-01,17:15,Toulouse FC,AJ Auxerre,completed,0,0,0.0,0.0,D,D
+Matchday 20,2026-02-01,17:15,OGC Nice,Stade Brestois 29,completed,2,2,0.0,2.0,D,A
+Matchday 20,2026-02-01,17:15,Angers SCO,FC Metz,completed,1,0,1.0,0.0,H,H
+Matchday 20,2026-02-01,20:45,RC Strasbourg Alsace,Paris Saint-Germain FC,completed,1,2,1.0,1.0,A,D
+Matchday 21,2026-02-06,20:45,FC Metz,Lille OSC,completed,0,0,0.0,0.0,D,D
+Matchday 21,2026-02-07,17:00,Racing Club de Lens,Stade Rennais FC 1901,completed,3,1,1.0,1.0,H,D
+Matchday 21,2026-02-07,19:00,Stade Brestois 29,FC Lorient,completed,2,0,0.0,0.0,H,D
+Matchday 21,2026-02-07,21:05,FC Nantes,Olympique Lyonnais,completed,0,1,0.0,1.0,A,A
+Matchday 21,2026-02-08,15:00,OGC Nice,AS Monaco FC,completed,0,0,0.0,0.0,D,D
+Matchday 21,2026-02-08,17:15,Le Havre AC,RC Strasbourg Alsace,completed,2,1,1.0,1.0,H,D
+Matchday 21,2026-02-08,17:15,AJ Auxerre,Paris FC,completed,0,0,0.0,0.0,D,D
+Matchday 21,2026-02-08,17:15,Angers SCO,Toulouse FC,completed,1,0,0.0,0.0,H,D
+Matchday 21,2026-02-08,20:45,Paris Saint-Germain FC,Olympique de Marseille,completed,5,0,2.0,0.0,H,H
+Matchday 22,2026-02-13,19:00,Stade Rennais FC 1901,Paris Saint-Germain FC,completed,3,1,1.0,0.0,H,H
+Matchday 22,2026-02-13,21:05,AS Monaco FC,FC Nantes,completed,3,1,3.0,1.0,H,H
+Matchday 22,2026-02-14,17:00,Olympique de Marseille,RC Strasbourg Alsace,completed,2,2,1.0,0.0,D,H
+Matchday 22,2026-02-14,19:00,Lille OSC,Stade Brestois 29,completed,1,1,0.0,0.0,D,D
+Matchday 22,2026-02-14,21:05,Paris FC,Racing Club de Lens,completed,0,5,0.0,2.0,A,A
+Matchday 22,2026-02-15,15:00,Le Havre AC,Toulouse FC,completed,2,1,1.0,1.0,H,D
+Matchday 22,2026-02-15,17:15,FC Lorient,Angers SCO,completed,2,0,1.0,0.0,H,H
+Matchday 22,2026-02-15,17:15,FC Metz,AJ Auxerre,completed,1,3,0.0,1.0,A,A
+Matchday 22,2026-02-15,20:45,Olympique Lyonnais,OGC Nice,completed,2,0,1.0,0.0,H,H
+Matchday 23,2026-02-20,20:45,Stade Brestois 29,Olympique de Marseille,completed,2,0,2.0,0.0,H,H
+Matchday 23,2026-02-21,17:00,Racing Club de Lens,AS Monaco FC,completed,2,3,1.0,0.0,A,H
+Matchday 23,2026-02-21,19:00,Toulouse FC,Paris FC,completed,1,1,0.0,1.0,D,A
+Matchday 23,2026-02-21,21:05,Paris Saint-Germain FC,FC Metz,completed,3,0,2.0,0.0,H,H
+Matchday 23,2026-02-22,15:00,AJ Auxerre,Stade Rennais FC 1901,completed,0,3,0.0,3.0,A,A
+Matchday 23,2026-02-22,17:15,FC Nantes,Le Havre AC,completed,2,0,2.0,0.0,H,H
+Matchday 23,2026-02-22,17:15,OGC Nice,FC Lorient,completed,3,3,2.0,1.0,D,H
+Matchday 23,2026-02-22,17:15,Angers SCO,Lille OSC,completed,0,1,0.0,1.0,A,A
+Matchday 23,2026-02-22,20:45,RC Strasbourg Alsace,Olympique Lyonnais,completed,3,1,1.0,0.0,H,H
+Matchday 24,2026-02-27,20:45,RC Strasbourg Alsace,Racing Club de Lens,completed,1,1,1.0,0.0,D,H
+Matchday 24,2026-02-28,17:00,Stade Rennais FC 1901,Toulouse FC,completed,1,0,1.0,0.0,H,H
+Matchday 24,2026-02-28,19:00,AS Monaco FC,Angers SCO,completed,2,0,0.0,0.0,H,D
+Matchday 24,2026-02-28,21:05,Le Havre AC,Paris Saint-Germain FC,completed,0,1,0.0,1.0,A,A
+Matchday 24,2026-03-01,15:00,Paris FC,OGC Nice,completed,1,0,1.0,0.0,H,H
+Matchday 24,2026-03-01,17:15,FC Lorient,AJ Auxerre,completed,2,2,2.0,2.0,D,D
+Matchday 24,2026-03-01,17:15,FC Metz,Stade Brestois 29,completed,0,1,0.0,0.0,A,D
+Matchday 24,2026-03-01,17:15,Lille OSC,FC Nantes,completed,1,0,0.0,0.0,H,D
+Matchday 24,2026-03-01,20:45,Olympique de Marseille,Olympique Lyonnais,completed,3,2,0.0,1.0,H,A
+Matchday 25,2026-03-06,20:45,Paris Saint-Germain FC,AS Monaco FC,completed,1,3,0.0,1.0,A,A
+Matchday 25,2026-03-07,17:00,FC Nantes,Angers SCO,completed,0,1,0.0,0.0,A,D
+Matchday 25,2026-03-07,19:00,AJ Auxerre,RC Strasbourg Alsace,completed,0,0,0.0,0.0,D,D
+Matchday 25,2026-03-07,21:05,Toulouse FC,Olympique de Marseille,completed,0,1,0.0,1.0,A,A
+Matchday 25,2026-03-08,15:00,Racing Club de Lens,FC Metz,completed,3,0,1.0,0.0,H,H
+Matchday 25,2026-03-08,17:15,OGC Nice,Stade Rennais FC 1901,completed,0,4,0.0,2.0,A,A
+Matchday 25,2026-03-08,17:15,Lille OSC,FC Lorient,completed,1,1,0.0,0.0,D,D
+Matchday 25,2026-03-08,17:15,Stade Brestois 29,Le Havre AC,completed,2,0,1.0,0.0,H,H
+Matchday 25,2026-03-08,20:45,Olympique Lyonnais,Paris FC,completed,1,1,0.0,0.0,D,D
+Matchday 26,2026-03-13,20:45,Olympique de Marseille,AJ Auxerre,completed,1,0,0.0,0.0,H,D
+Matchday 26,2026-03-14,17:00,FC Lorient,Racing Club de Lens,completed,2,1,1.0,0.0,H,H
+Matchday 26,2026-03-14,19:00,Angers SCO,OGC Nice,completed,0,2,0.0,0.0,A,D
+Matchday 26,2026-03-14,21:05,AS Monaco FC,Stade Brestois 29,completed,2,0,1.0,0.0,H,H
+Matchday 26,2026-03-15,15:00,RC Strasbourg Alsace,Paris FC,completed,0,0,0.0,0.0,D,D
+Matchday 26,2026-03-15,17:15,Le Havre AC,Olympique Lyonnais,completed,0,0,0.0,0.0,D,D
+Matchday 26,2026-03-15,17:15,FC Metz,Toulouse FC,completed,3,4,2.0,3.0,A,A
+Matchday 26,2026-03-15,20:45,Stade Rennais FC 1901,Lille OSC,completed,1,2,0.0,1.0,A,A
+Matchday 27,2026-03-20,20:45,Racing Club de Lens,Angers SCO,completed,5,1,3.0,0.0,H,H
+Matchday 27,2026-03-21,17:00,Toulouse FC,FC Lorient,completed,1,0,0.0,0.0,H,D
+Matchday 27,2026-03-21,19:00,AJ Auxerre,Stade Brestois 29,completed,3,0,1.0,0.0,H,H
+Matchday 27,2026-03-21,21:05,OGC Nice,Paris Saint-Germain FC,completed,0,4,0.0,1.0,A,A
+Matchday 27,2026-03-22,15:00,Olympique Lyonnais,AS Monaco FC,completed,1,2,1.0,0.0,A,H
+Matchday 27,2026-03-22,17:15,Paris FC,Le Havre AC,completed,3,2,2.0,0.0,H,H
+Matchday 27,2026-03-22,17:15,Olympique de Marseille,Lille OSC,completed,1,2,1.0,0.0,A,H
+Matchday 27,2026-03-22,17:15,Stade Rennais FC 1901,FC Metz,completed,0,0,0.0,0.0,D,D
+Matchday 27,2026-03-22,20:45,FC Nantes,RC Strasbourg Alsace,completed,2,3,1.0,1.0,A,D
+Matchday 28,2026-04-03,20:45,Paris Saint-Germain FC,Toulouse FC,completed,3,1,2.0,1.0,H,H
+Matchday 28,2026-04-04,17:00,RC Strasbourg Alsace,OGC Nice,completed,3,1,3.0,0.0,H,H
+Matchday 28,2026-04-04,19:00,Stade Brestois 29,Stade Rennais FC 1901,completed,3,4,1.0,2.0,A,A
+Matchday 28,2026-04-04,21:05,Lille OSC,Racing Club de Lens,completed,3,0,1.0,0.0,H,H
+Matchday 28,2026-04-05,15:00,Angers SCO,Olympique Lyonnais,completed,0,0,0.0,0.0,D,D
+Matchday 28,2026-04-05,17:15,Le Havre AC,AJ Auxerre,completed,1,1,1.0,1.0,D,D
+Matchday 28,2026-04-05,17:15,FC Lorient,Paris FC,completed,1,1,0.0,0.0,D,D
+Matchday 28,2026-04-05,17:15,FC Metz,FC Nantes,completed,0,0,0.0,0.0,D,D
+Matchday 28,2026-04-05,20:45,AS Monaco FC,Olympique de Marseille,completed,2,1,0.0,0.0,H,D
+Matchday 29,2026-04-10,19:00,Paris FC,AS Monaco FC,completed,4,1,3.0,1.0,H,H
+Matchday 29,2026-04-10,21:05,Olympique de Marseille,FC Metz,completed,3,1,1.0,0.0,H,H
+Matchday 29,2026-04-11,19:00,AJ Auxerre,FC Nantes,completed,0,0,0.0,0.0,D,D
+Matchday 29,2026-04-11,21:05,Stade Rennais FC 1901,Angers SCO,completed,2,1,2.0,0.0,H,H
+Matchday 29,2026-04-12,17:15,Toulouse FC,Lille OSC,completed,0,4,0.0,1.0,A,A
+Matchday 29,2026-04-12,17:15,OGC Nice,Le Havre AC,completed,1,1,0.0,1.0,D,A
+Matchday 29,2026-04-12,20:45,Olympique Lyonnais,FC Lorient,completed,2,0,0.0,0.0,H,D
+Matchday 30,2026-04-17,20:45,Racing Club de Lens,Toulouse FC,completed,3,2,0.0,2.0,H,A
+Matchday 30,2026-04-18,17:00,FC Lorient,Olympique de Marseille,completed,2,0,1.0,0.0,H,H
+Matchday 30,2026-04-18,19:00,Angers SCO,Le Havre AC,completed,1,1,1.0,1.0,D,D
+Matchday 30,2026-04-18,21:05,Lille OSC,OGC Nice,completed,0,0,0.0,0.0,D,D
+Matchday 30,2026-04-19,15:00,AS Monaco FC,AJ Auxerre,completed,2,2,0.0,2.0,D,A
+Matchday 30,2026-04-19,17:15,FC Metz,Paris FC,completed,1,3,1.0,1.0,A,D
+Matchday 30,2026-04-19,17:15,FC Nantes,Stade Brestois 29,completed,1,1,1.0,0.0,D,H
+Matchday 30,2026-04-19,17:15,RC Strasbourg Alsace,Stade Rennais FC 1901,completed,0,3,0.0,1.0,A,A
+Matchday 30,2026-04-19,20:45,Paris Saint-Germain FC,Olympique Lyonnais,completed,1,2,0.0,2.0,A,A
+Matchday 26,2026-04-22,19:00,Paris Saint-Germain FC,FC Nantes,completed,3,0,2.0,0.0,H,H
+Matchday 31,2026-04-24,20:45,Stade Brestois 29,Racing Club de Lens,completed,3,3,3.0,0.0,D,H
+Matchday 31,2026-04-25,15:00,Olympique Lyonnais,AJ Auxerre,completed,3,2,1.0,1.0,H,D
+Matchday 31,2026-04-25,19:00,Angers SCO,Paris Saint-Germain FC,completed,0,3,0.0,2.0,A,A
+Matchday 31,2026-04-25,21:05,Toulouse FC,AS Monaco FC,completed,2,2,0.0,2.0,D,A
+Matchday 31,2026-04-26,15:00,FC Lorient,RC Strasbourg Alsace,completed,2,3,1.0,0.0,A,H
+Matchday 31,2026-04-26,17:15,Le Havre AC,FC Metz,completed,4,4,2.0,2.0,D,D
+Matchday 31,2026-04-26,17:15,Paris FC,Lille OSC,completed,0,1,0.0,1.0,A,A
+Matchday 31,2026-04-26,17:15,Stade Rennais FC 1901,FC Nantes,completed,2,1,1.0,1.0,H,D
+Matchday 31,2026-04-26,20:45,Olympique de Marseille,OGC Nice,completed,1,1,0.0,0.0,D,D
+Matchday 32,2026-05-02,15:00,FC Nantes,Olympique de Marseille,completed,3,0,0.0,0.0,H,D
+Matchday 32,2026-05-02,17:00,Paris Saint-Germain FC,FC Lorient,completed,2,2,1.0,1.0,D,D
+Matchday 32,2026-05-02,19:00,FC Metz,AS Monaco FC,completed,1,2,0.0,0.0,A,D
+Matchday 32,2026-05-02,21:05,OGC Nice,Racing Club de Lens,completed,1,1,0.0,0.0,D,D
+Matchday 32,2026-05-03,15:00,Lille OSC,Le Havre AC,completed,1,1,1.0,1.0,D,D
+Matchday 32,2026-05-03,17:15,AJ Auxerre,Angers SCO,completed,3,1,1.0,0.0,H,H
+Matchday 32,2026-05-03,17:15,Paris FC,Stade Brestois 29,completed,4,0,2.0,0.0,H,H
+Matchday 32,2026-05-03,17:15,RC Strasbourg Alsace,Toulouse FC,completed,1,2,1.0,1.0,A,D
+Matchday 32,2026-05-03,20:45,Olympique Lyonnais,Stade Rennais FC 1901,completed,4,2,2.0,1.0,H,H
+Matchday 33,2026-05-08,20:45,Racing Club de Lens,FC Nantes,completed,1,0,0.0,0.0,H,D
+Matchday 33,2026-05-10,21:00,Le Havre AC,Olympique de Marseille,completed,0,1,0.0,0.0,A,D
+Matchday 33,2026-05-10,21:00,AJ Auxerre,OGC Nice,completed,2,1,1.0,1.0,H,D
+Matchday 33,2026-05-10,21:00,AS Monaco FC,Lille OSC,completed,0,1,0.0,0.0,A,D
+Matchday 33,2026-05-10,21:00,FC Metz,FC Lorient,completed,0,4,0.0,1.0,A,A
+Matchday 33,2026-05-10,21:00,Toulouse FC,Olympique Lyonnais,completed,2,1,1.0,0.0,H,H
+Matchday 33,2026-05-10,21:00,Paris Saint-Germain FC,Stade Brestois 29,completed,1,0,0.0,0.0,H,D
+Matchday 33,2026-05-10,21:00,Angers SCO,RC Strasbourg Alsace,completed,1,1,0.0,1.0,D,A
+Matchday 33,2026-05-10,21:00,Stade Rennais FC 1901,Paris FC,completed,2,1,0.0,0.0,H,D
+Matchday 29,2026-05-13,19:00,Stade Brestois 29,RC Strasbourg Alsace,completed,1,2,1.0,2.0,A,A
+Matchday 29,2026-05-13,21:00,Racing Club de Lens,Paris Saint-Germain FC,completed,0,2,0.0,1.0,A,A
+Matchday 34,2026-05-17,21:00,FC Lorient,Le Havre AC,completed,0,2,0.0,1.0,A,A
+Matchday 34,2026-05-17,21:00,FC Nantes,Toulouse FC,abandoned,0,0,,,D,
+Matchday 34,2026-05-17,21:00,Paris FC,Paris Saint-Germain FC,completed,2,1,0.0,0.0,H,D
+Matchday 34,2026-05-17,21:00,OGC Nice,FC Metz,completed,0,0,0.0,0.0,D,D
+Matchday 34,2026-05-17,21:00,Olympique Lyonnais,Racing Club de Lens,completed,0,4,0.0,3.0,A,A
+Matchday 34,2026-05-17,21:00,Olympique de Marseille,Stade Rennais FC 1901,completed,3,1,2.0,0.0,H,H
+Matchday 34,2026-05-17,21:00,Lille OSC,AJ Auxerre,completed,0,2,0.0,1.0,A,A
+Matchday 34,2026-05-17,21:00,RC Strasbourg Alsace,AS Monaco FC,completed,5,4,1.0,3.0,H,A
+Matchday 34,2026-05-17,21:00,Stade Brestois 29,Angers SCO,completed,1,1,0.0,0.0,D,D
