@@ -1,4 +1,4 @@
-# Football Data Analysis (2025–26)
+# Football Data Analysis (2025-26)
 
 A personal data science project exploring football across Europe's top five
 leagues using player-level and match-level data.
@@ -17,8 +17,8 @@ and predictive modelling.
 
 ## Data Sources
 
-- Player Data: [Football Players Stats 2025–2026 (Kaggle)](https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026)
-- Match Data: [OpenFootball (2025–26)](https://github.com/openfootball/football.json/tree/master/2025-26) — Public Domain (CC0)
+- Player Data: [Football Players Stats 2025-2026 (Kaggle)](https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026)
+- Match Data: [OpenFootball (2025-26)](https://github.com/openfootball/football.json/tree/master/2025-26) (Public Domain, CC0)
 
 ## Project Workflow
 
@@ -44,7 +44,7 @@ to preserve the raw data and maintain reproducibility.
 
 ### 2. Data Transformation and Feature Engineering
 
-Each EDA notebook performs its own data transformations based on the
+Each notebook performs its own data transformations based on the
 requirements of the analysis.
 
 These include:
@@ -59,6 +59,8 @@ These include:
 - Normalizing points to account for different league sizes.
 - Creating weighted metrics for league competitiveness.
 - Categorizing matches based on local kick-off times.
+- Calculating rolling averages to represent recent team performance.
+- Creating binary outcome variables for classification.
 
 Rather than using a single transformed dataset for every analysis,
 each notebook prepares the data according to its analytical objective.
@@ -128,8 +130,8 @@ Statistical techniques and visualizations used throughout the project include:
 
 ### 5. Regression and Predictive Modelling
 
-Following the exploratory analysis, linear regression is applied to
-player-level and match-level football data.
+Following the exploratory analysis, linear and logistic regression
+are applied to player-level and match-level football data.
 
 #### Simple Linear Regression
 
@@ -142,17 +144,35 @@ player-level and match-level football data.
 
 - Predicting goals scored using historical team performance.
 - Calculating rolling averages over the previous five matches.
-- Considering recent offensive and defensive performance,
-  opposition strength and home advantage.
+- Considering recent attacking and defensive performance,
+  opponent performance and home advantage.
 - Chronological training and testing split.
 
 Both simple and multiple linear regression are implemented from scratch
 using NumPy and using scikit-learn.
 
-The implementations are compared using regression coefficients, R²,
+The implementations are compared using regression coefficients, R2,
 MSE, RMSE and MAE.
 
-Logistic regression is planned as the next stage of the project.
+#### Single-Variable Logistic Regression
+
+- Predicting whether a team wins using half-time goal difference.
+- Binary classification of wins and non-wins.
+- Visualizing winning probabilities using the logistic regression curve.
+
+#### Multiple-Variable Logistic Regression
+
+- Predicting match outcomes before kickoff using recent team performance.
+- Considering recent points, goals scored, goals conceded,
+  opponent form and home advantage.
+- Calculating predicted winning probabilities.
+
+Both logistic regression models are implemented using scikit-learn
+and evaluated using accuracy, baseline accuracy and confusion matrices.
+
+Rolling averages are calculated using previous matches only.
+Chronological train-test splits are used for match-level models
+to prevent data leakage.
 
 ## League Competitiveness Index (LCI)
 
@@ -181,8 +201,12 @@ defined methodology.
   forwards' scoring rates in the regression test dataset.
 - Historical team performance and home advantage explain approximately
   4.65% of the variation in goals scored in the match-level test dataset.
-- Manual and scikit-learn regression implementations produce nearly
+- Manual and scikit-learn linear regression implementations produce nearly
   identical results.
+- Logistic regression using half-time goal difference achieves a test
+  accuracy of 78.90%, compared to a baseline accuracy of 63.15%.
+- Pre-match logistic regression achieves an accuracy of 63.32%,
+  only slightly exceeding the baseline accuracy of 62.99%.
 
 ## Repository Structure
 
@@ -214,7 +238,8 @@ football-data-analysis/
 ├── Preprocessing/
 │   └── match-data-cleaning.ipynb
 ├── Regression/
-│   └── linear-regression.ipynb
+│   ├── linear-regression.ipynb
+│   └── logistic-regression.ipynb
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -232,7 +257,7 @@ with their respective notebook folders as the working directory.
 
 ## Upcoming Work
 
-- Logistic Regression
 - Additional Feature Engineering
-- Advanced Model Evaluation
+- Model Evaluation
 - Regularization
+- Other Machine Learning Models
