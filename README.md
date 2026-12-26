@@ -128,14 +128,31 @@ Statistical techniques and visualizations used throughout the project include:
 
 ### 5. Regression and Predictive Modelling
 
-Following the exploratory analysis, the next stage of the project
-focuses on applying regression and machine learning techniques to
-football data.
+Following the exploratory analysis, linear regression is applied to
+player-level and match-level football data.
 
-Potential applications include predicting match outcomes using
-historical team performance and recent form.
+#### Simple Linear Regression
 
-This stage is currently in development.
+- Relationship between shooting frequency and non-penalty goals per 90
+  among forwards.
+- Minimum playing-time threshold of 1000 minutes.
+- Player-based training and testing split.
+
+#### Multiple Linear Regression
+
+- Predicting goals scored using historical team performance.
+- Calculating rolling averages over the previous five matches.
+- Considering recent offensive and defensive performance,
+  opposition strength and home advantage.
+- Chronological training and testing split.
+
+Both simple and multiple linear regression are implemented from scratch
+using NumPy and using scikit-learn.
+
+The implementations are compared using regression coefficients, R²,
+MSE, RMSE and MAE.
+
+Logistic regression is planned as the next stage of the project.
 
 ## League Competitiveness Index (LCI)
 
@@ -160,6 +177,12 @@ defined methodology.
 - Evening matches exhibit the greatest variability in entertainment scores.
 - La Liga ranks highest in overall league competitiveness according to
   the LCI.
+- Shooting frequency explains approximately 41.8% of the variation in
+  forwards' scoring rates in the regression test dataset.
+- Historical team performance and home advantage explain approximately
+  4.65% of the variation in goals scored in the match-level test dataset.
+- Manual and scikit-learn regression implementations produce nearly
+  identical results.
 
 ## Repository Structure
 
@@ -199,7 +222,8 @@ football-data-analysis/
 
 ## Tools and Libraries
 
-Python, NumPy, Pandas, Matplotlib, Seaborn, SciPy and Jupyter Notebook.
+Python, NumPy, Pandas, Matplotlib, Seaborn, SciPy,
+Scikit-learn and Jupyter Notebook.
 
 Dependencies are listed in `requirements.txt`.
 
@@ -208,8 +232,7 @@ with their respective notebook folders as the working directory.
 
 ## Upcoming Work
 
-- Linear Regression
 - Logistic Regression
-- Feature Engineering for Predictive Modelling
-- Model Evaluation
+- Additional Feature Engineering
+- Advanced Model Evaluation
 - Regularization
